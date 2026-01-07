@@ -1,0 +1,8 @@
+{
+  "name": "Kiosk Connect Workspace",
+  "description": "A touch-optimized collaborative workspace for professional environments featuring video conferencing, AI-enhanced whiteboarding, and screen sharing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

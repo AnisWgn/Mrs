@@ -1,0 +1,129 @@
+================================================================================
+MANUEL UTILISATEUR - BORNE INTERACTIVE "ESPACE DIRECTION"
+Version 2.1 - Mise à jour fonctionnalités
+================================================================================
+
+1. PRÉSENTATION GÉNÉRALE
+--------------------------------------------------------------------------------
+Cette borne interactive est conçue pour les espaces de direction et les salles de 
+conseil. Elle permet de lancer rapidement des visioconférences, d'animer des 
+brainstormings sur un tableau blanc infini et de gérer l'espace de collaboration.
+
+L'interface est optimisée pour une utilisation tactile debout ("Fat Finger Design"), 
+avec des zones de contrôle situées en bas de l'écran pour l'ergonomie.
+
+2. DÉMARRAGE ET CONNEXION
+--------------------------------------------------------------------------------
+A. ÉCRAN DE VEILLE
+   - Automatique : S'active après 1 minute d'inactivité.
+   - Manuelle : Utilisez le bouton "Lune" (voir section 6) pour l'activer immédiatement.
+   - ACTION : Touchez n'importe où sur l'écran pour réveiller la borne.
+
+B. ÉCRAN DE CONNEXION
+   Deux modes sont disponibles :
+   
+   1. Espace Direction (Invité) :
+      - Accès libre sans mot de passe.
+      - Cliquez sur la grande carte bleue "Espace Direction".
+      - Donne accès aux fonctions de base (Visio, Tableau Blanc).
+
+   2. Espace Admin :
+      - Cliquez sur la carte blanche "Espace Admin".
+      - Un clavier numérique apparaît.
+      - Code PIN par défaut : 0000.
+      - Donne accès aux paramètres de configuration (changement des codes).
+
+3. LE TABLEAU DE BORD (DASHBOARD)
+--------------------------------------------------------------------------------
+L'écran d'accueil est divisé en deux zones :
+- GAUCHE : Informations (Heure, Date, Message de bienvenue).
+- DROITE : Boutons d'action (Tableau Blanc, Visioconférence).
+
+Bouton Accessibilité (PMR) :
+- Situé en bas à droite (icône Fauteuil Roulant / Bonhomme).
+- ACTION : Appuyez pour basculer l'interface en mode "Bas de l'écran", rendant 
+  tous les boutons accessibles à une personne en position assise.
+
+4. FONCTIONNALITÉS
+--------------------------------------------------------------------------------
+
+A. ATELIER CRÉATIF (TABLEAU BLANC)
+   Un espace de dessin infini.
+   
+   Barre d'outils (en bas au centre) :
+   - Crayon : Pour écrire ou dessiner.
+   - Gomme : Pour effacer des traits.
+   - Formes : Carré et Cercle.
+   - Annuler (Flèche arrière) : Annule la dernière action.
+   - Corbeille : Efface tout l'écran.
+
+   Palette (visible quand le crayon est actif) :
+   - 5 couleurs (Anthracite, Bleu, Saumon, Or, Sauge).
+   - 4 épaisseurs de trait.
+
+B. SALON VISIO (VIDEOCONFERENCE)
+   Permet de rejoindre des réunions Jitsi, Teams, Zoom, etc.
+
+   1. Mode Salle Permanente :
+      - Laissez le champ de saisie vide.
+      - Appuyez sur "Démarrer".
+      - Vous rejoignez la salle par défaut "Executive-Boardroom-Lobby".
+
+   2. Rejoindre une salle spécifique ou externe :
+      - Tapez un nom (ex: "Projet-Alpha") -> Lance une réunion interne sécurisée.
+
+   3. Inviter des participants :
+      - Un QR Code est affiché sur l'écran d'accueil Visio.
+      - Les invités peuvent le scanner avec leur smartphone pour obtenir le lien 
+        de la réunion et la rejoindre depuis leur propre appareil.
+
+   4. Contrôles en appel :
+      - Le bouton RACCROCHER (Rouge) est situé en bas au centre, volontairement 
+        positionné plus haut pour ne pas gêner les contrôles natifs de l'outil visio.
+
+5. ADMINISTRATION ET SÉCURITÉ
+--------------------------------------------------------------------------------
+Accessible uniquement via le compte "Espace Admin".
+
+A. MODIFICATION DES CODES PIN
+   Allez dans le module "Administration" depuis le Dashboard.
+   
+   - PIN Kiosque : Code requis pour déverrouiller l'écran s'il est verrouillé.
+     (Défaut : 1234)
+   
+   - PIN Admin : Code requis pour se connecter au compte Admin.
+     (Défaut : 0000)
+
+   Saisissez les nouveaux codes et appuyez sur "Sauvegarder" (Disquette).
+
+B. VERROUILLAGE KIOSQUE (LOCK MODE)
+   Voir section 6 pour l'utilisation du bouton Cadenas.
+
+6. BARRE D'ACTIONS RAPIDES (HAUT DROITE)
+--------------------------------------------------------------------------------
+En mode standard (non-PMR), trois boutons flottants sont disponibles en haut à 
+droite de l'écran pour un contrôle rapide :
+
+A. MAISON (ACCUEIL)
+   - Retour immédiat au tableau de bord principal (Dashboard).
+
+B. LUNE (VEILLE)
+   - Bascule immédiatement l'écran en mode veille (Screensaver).
+   - Utile pour masquer des informations confidentielles ou en quittant la salle.
+
+C. CADENAS (MODE KIOSQUE)
+   - Cadenas Ouvert (Rouge) : L'application n'est pas verrouillée en plein écran.
+     Appuyez pour activer le mode Kiosque sécurisé.
+   - Cadenas Fermé (Vert) : L'application est verrouillée. 
+     Appuyez pour déverrouiller (Code PIN Kiosque requis).
+
+7. DÉPANNAGE RAPIDE
+--------------------------------------------------------------------------------
+- L'écran est figé ? L'application recharge automatiquement après inactivité.
+- Pas de son/vidéo ? Vérifiez que la borne a bien autorisé l'accès Micro/Caméra 
+  dans le navigateur (Chrome/Edge).
+- Code PIN oublié ? Contactez le support technique pour une réinitialisation physique.
+
+================================================================================
+FIN DU MANUEL
+================================================================================
